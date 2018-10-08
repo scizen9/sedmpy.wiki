@@ -1,0 +1,1 @@
+sedmpy operates the SEDM website, automatic pipeline, and database.  See also pysedm.
